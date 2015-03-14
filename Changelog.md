@@ -1,5 +1,3 @@
-# Changelog
-
 *25th July 2007: v0.10*
 
   * by default, vicpack now uses input image color indexes directly for color matching. colors are assumed to be in the standard c64 palette order.
